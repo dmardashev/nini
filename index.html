@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sturua & Partners — Tailored Financial Solutions</title>
+  <link rel="preload" href="styles.css" as="style">
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Sturua & Partners">
+        <img src="logo.png" alt="Sturua & Partners" class="brand-logo" />
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Меню" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="primaryNav">
+        <a href="#home">Home</a>
+        <a href="#mission">Mission</a>
+        <a href="#services">Services</a>
+        <a href="#values">Values</a>
+        <a href="#about">About</a>
+        <a href="#disclaimer">Disclaimer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero hero-full">
+      <div class="hero-bg">
+        <img src="./office.png" alt="Office" />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-inner" data-shift="-20vh">
+        <div class="hero-text hero-text-panel">
+          <h1>Tailored Financial Solutions</h1>
+          <p>In partnership with a Swiss-based multi-family office, we assist HNWI seeking international support with
+            tailored solutions that enhance their wealth and secure their legacy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="section">
+      <div class="container">
+        <h2>Our Mission</h2>
+        <div class="cards two">
+          <article class="card">
+            <h3>International Support</h3>
+            <p>We assist and offer our knowledge to HNWI clients seeking international support to diversify their wealth
+              and increase global footprint.</p>
+          </article>
+          <article class="card">
+            <h3>Synergies in Partnership</h3>
+            <p>We leverage the multi-family office concept, allowing clients to benefit from unique advantages and cost
+              savings when negotiating with various partners.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2>Services Offered</h2>
+        <div class="cards four">
+          <article class="card">
+            <h3>1. Financial</h3>
+            <p>Comprehensive private banking services: account opening and investment supervision tailored to client
+              requirements.</p>
+          </article>
+          <article class="card">
+            <h3>2. Legal</h3>
+            <p>Connection with top experts for company/trust formation and tax advisory, ensuring compliance with
+              international regulations.</p>
+          </article>
+          <article class="card">
+            <h3>3. Alternative Investments</h3>
+            <p>Access to private equity, real estate and other alternatives to diversify client portfolios.</p>
+          </article>
+          <article class="card">
+            <h3>4. Concierge</h3>
+            <p>Residence by investment, private schooling, wine, vintage cars, and personalized art acquisitions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="values" class="section">
+      <div class="container">
+        <h2>Our Values</h2>
+        <div class="cards three">
+          <article class="card">
+            <h3>Honesty</h3>
+            <p>We uphold the highest standards of integrity and transparency, ensuring clients have full clarity and
+              confidence.</p>
+          </article>
+          <article class="card">
+            <h3>Development & Flexibility</h3>
+            <p>We evolve expertise and remain adaptable to changing markets, providing innovative solutions to evolving
+              needs.</p>
+          </article>
+          <article class="card">
+            <h3>Teamwork</h3>
+            <p>We believe in collaboration and work seamlessly to achieve the best outcomes for our clients.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <ul class="kv">
+            <li><strong>Name:</strong> Nini Sturua</li>
+            <li><strong>Experience:</strong> 18+ years in Banking (HSBC, TBC Bank)</li>
+            <li><strong>Education:</strong> ESM-Tbilisi, London Business School, IMD</li>
+            <li><strong>Achievement:</strong> Created and led Wealth Management at TBC Bank for 14 years</li>
+            <li><strong>Contact:</strong> <a href="mailto:nini@sturua.world">nini@sturua.world</a></li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <div class="ph media-ph">
+            <img src="./nini.jpg" alt="Nini" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="disclaimer" class="section glass-disclaimer">
+      <div class="container">
+        <h2>Disclaimer</h2>
+        <p class="disclaimer">
+          The information on this site is for general informational purposes only and does not constitute an offer,
+          promise to commit, or commercial proposal. Sturua & Partners provides consultancy and advisory services in the
+          areas of wealth management supervision, account opening, company setup, residence permits by investment, and
+          concierge services. We do not offer wealth/asset management or financial advisory services. All information
+          shared is intended to guide and assist clients and should not be interpreted as financial advice. Sturua &
+          Partners is not responsible for any financial outcomes resulting from actions taken based on the information
+          provided.
+        </p>
+        <footer class="site-footer merged">
+          <div class="container footer-inner">
+            <div>© Sturua & Partners</div>
+            <div class="foot-links">
+              <a href="#disclaimer">Legal</a>
+              <a href="mailto:nini@sturua.world">Contact</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Mobile menu toggle
+    (function () {
+      const btn = document.getElementById('menuToggle');
+      const nav = document.getElementById('primaryNav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const open = document.body.classList.toggle('nav-open');
+          btn.setAttribute('aria-expanded', open);
+        });
+        nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { document.body.classList.remove('nav-open'); btn.setAttribute('aria-expanded', 'false'); }));
+      }
+    })();
+
+    // Hero scroll blur + slide under header
+    (function () {
+      const panel = document.querySelector('.hero-text-panel');
+      const heroInner = document.querySelector('.hero-inner');
+      const header = document.querySelector('.site-header');
+      if (!panel || !header || !heroInner) return;
+      const baseShift = heroInner.getAttribute('data-shift') || '-20vh';
+      heroInner.style.transform = `translateY(${baseShift})`;
+      const headerH = () => header.getBoundingClientRect().height;
+      function onScroll() {
+        const scrollY = window.scrollY || window.pageYOffset;
+        const max = window.innerHeight * 0.6;
+        const t = Math.min(scrollY / max, 1);
+        const translate = t * -40; // panel upward animation
+        const blur = t * 8;
+        const fade = 1 - t * 0.55;
+        panel.style.transform = `translateY(${translate}px)`;
+        panel.style.filter = `blur(${blur}px)`;
+        panel.style.opacity = fade.toFixed(3);
+        if (scrollY > headerH() * 0.3) { panel.classList.add('is-exiting'); } else { panel.classList.remove('is-exiting'); }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      onScroll();
+    })();
+
+    // Mission parallax & services background swap
+    (function () {
+      const mission = document.getElementById('mission');
+      const services = document.getElementById('services');
+      if (!mission || !services) return;
+      let servicesLocked = false;
+      let revealed = false;
+      let parallaxActive = false;
+      let missionDocTop = null;
+      let ticking = false;
+      let currentLift = 0;
+      const maxLift = 440; // parallax range
+      let anchorJumping = false;
+
+      // Поддержка клика по ссылке #mission (видимость и корректная позиция)
+      const missionLink = document.querySelector('a[href="#mission"]');
+      function jumpToMission(fromHash) {
+        if (!revealed) {
+          document.body.classList.add('mission-revealed');
+          revealed = true;
+        }
+        // временно отключаем параллакс, фиксируем положение
+        parallaxActive = false;
+        currentLift = 0;
+        mission.style.transition = 'none';
+        mission.style.transform = 'translateY(0)';
+        anchorJumping = true;
+        const header = document.querySelector('.site-header');
+        const headerH = header ? header.getBoundingClientRect().height : 0;
+        const targetY = mission.getBoundingClientRect().top + (window.scrollY || window.pageYOffset) - headerH - 8;
+        if (fromHash) {
+          window.scrollTo(0, targetY);
+          finalizeAfterJump();
+        } else {
+          window.scrollTo({ top: targetY, behavior: 'smooth' });
+          setTimeout(finalizeAfterJump, 650); // дождаться плавного скролла
+        }
+      }
+      function finalizeAfterJump() {
+        // после позиционирования активируем параллакс
+        missionDocTop = mission.getBoundingClientRect().top + (window.scrollY || window.pageYOffset);
+        parallaxActive = true;
+        anchorJumping = false;
+      }
+      if (missionLink) {
+        missionLink.addEventListener('click', (e) => {
+          e.preventDefault();
+          jumpToMission(false);
+        });
+      }
+      // Если страница загружена сразу с хэшем #mission
+      if (location.hash === '#mission') {
+        window.addEventListener('load', () => jumpToMission(true));
+      }
+
+      function activateParallax() {
+        if (parallaxActive) return;
+        parallaxActive = true;
+        // убираем transition чтобы не дёргалось при дальнейшем transform
+        mission.style.transition = 'none';
+        // фиксируем исходную вертикаль документа
+        missionDocTop = mission.getBoundingClientRect().top + (window.scrollY || window.pageYOffset);
+      }
+
+      // Ждём окончания анимации появления (transform)
+      mission.addEventListener('transitionend', (e) => {
+        if (e.propertyName === 'transform' && revealed) {
+          activateParallax();
+        }
+      });
+
+      function updateParallax(scrollY) {
+        if (!parallaxActive) return; // ещё не активирован
+        const viewportH = window.innerHeight;
+        // Старт прогресса когда низ экрана достигает верха секции
+        const progress = Math.min(Math.max((scrollY - (missionDocTop - viewportH)) / viewportH, 0), 1);
+        const targetLift = progress * maxLift;
+        // сглаживание
+        currentLift += (targetLift - currentLift) * 0.15;
+        mission.style.transform = `translateY(${-currentLift}px)`;
+      }
+
+      function requestTick(scrollY) {
+        if (!ticking) {
+          requestAnimationFrame(() => {
+            updateParallax(scrollY);
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+
+      function onScroll() {
+        const scrollY = window.scrollY || window.pageYOffset;
+        const viewportH = window.innerHeight;
+
+        // Reveal mission after minimal scroll (e.g., > 10px)
+        if (!revealed && scrollY > 10) {
+          document.body.classList.add('mission-revealed');
+          revealed = true;
+          // Если пользователь уже прокрутил далеко, активируем parallax сразу по таймеру (fallback)
+          if (scrollY > 100) setTimeout(activateParallax, 50);
+        } else if (revealed && scrollY <= 10) {
+          // Hide again at very top
+          document.body.classList.remove('mission-revealed');
+          revealed = false;
+          parallaxActive = false;
+          currentLift = 0;
+          mission.style.transition = '';
+          mission.style.transform = ''; // вернём исходное (CSS translateY(400px))
+        }
+
+        requestTick(scrollY);
+
+        // Services background: lock ON after first partial intersection
+        if (!servicesLocked) {
+          const servRect = services.getBoundingClientRect();
+          if (servRect.top < viewportH && servRect.bottom > 0) {
+            document.body.classList.add('bg-services');
+            servicesLocked = true;
+          }
+        } else {
+          document.body.classList.add('bg-services');
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', () => { if (parallaxActive && missionDocTop != null) { missionDocTop = mission.getBoundingClientRect().top + (window.scrollY || window.pageYOffset); } });
+      onScroll();
+    })();
+  </script>
+</body>
+
+</html>
